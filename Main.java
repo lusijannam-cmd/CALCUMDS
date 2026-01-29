@@ -21,7 +21,7 @@ public class Main {
         switch (choice) {
             case 1:
                 break;
-            case 2:
+            case 2: System.out.println("Result: " + (a / b));
                 break;
             case 3:
                 break;
